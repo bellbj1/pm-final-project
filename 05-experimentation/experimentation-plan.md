@@ -15,7 +15,7 @@
 | Sample size per arm | 1,569 |
 | Traffic split | 50 / 50 |
 | Test duration | 28 days, covering four weekly cycles. |
-| Significance threshold | p < 0.05 (80%) |
+| Significance threshold | p < 0.05 (95%) |
 
 ## Control vs. Variant
 - **Control (A):** Keep the existing delivery workflow unchanged, without the B6 actionable compliance alert. Diego navigates three screens to mark the stop delivered; at the doorstep, he has started texting his dispatcher instead. Measure required compliance checks logged using the same definition and completion window as Variant B.
@@ -41,7 +41,7 @@ No prefill, auto-completion, checklist redesign, reminders, snooze, or step prog
 > I believe that B6 Driver Alert Notifications for Frontline delivery driver who uses the app repeatedly to execute routes and record completed deliveries. will result in Complete each stop and record its outcome quickly, without unnecessary interaction at the doorstep., as measured by a +5 points (48% -> 53%) change in Log Compliance Checks within 28 days, covering four weekly cycles.. We will protect Managers CSAT throughout the test.
 
 ## Shipping criteria
-> We will **ship** if Log Compliance Checks improves by ≥ +5 points (48% -> 53%) at p < 0.05 (80%) and Managers CSAT does not reach Managers CSAT must not decline by more than 5 percentage points versus control, using the same survey and scoring method. after 28 days, covering four weekly cycles..
+> We will **ship** if Log Compliance Checks improves by ≥ +5 points (48% -> 53%) at p < 0.05 (95%) and Managers CSAT does not reach Managers CSAT must not decline by more than 5 percentage points versus control, using the same survey and scoring method. after 28 days, covering four weekly cycles..
 > We will **iterate** if direction is positive but lift is below the MDE.
 > We will **kill** if the primary metric shows no improvement or moves negatively.
 > The read date is fixed at the end of 28 days, covering four weekly cycles., no results reviewed before this date.
